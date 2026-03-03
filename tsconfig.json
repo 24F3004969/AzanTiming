@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "moduleResolution": "Node",
+    "strict": true,
+
+    "rootDir": "js",            // inputs live under ./js
+    "outDir": "js",             // outputs also go under ./js (same tree)
+    "sourceMap": true,          // optional: easier debugging
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "./js/prayer/**/*.ts"       // your TS sources
+  ],
+  "exclude": [
+    "node_modules"              // DO NOT exclude 'js' here since sources live there
+  ]
+}
